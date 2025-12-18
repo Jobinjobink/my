@@ -1,0 +1,169 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+
+
+/* body {
+    background: #000;
+    color: #fff;
+} */
+
+/* Header */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 70px;
+    background: linear-gradient(90deg, #1e1e1e, #2c2c2c);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 70px;
+    z-index: 100;
+    border-bottom: 1px solid #333;
+}
+
+.logo {
+    
+    color: #d2d2d2;
+    font-size: 1.45rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.navbar nav a {
+    color: #cfcfcf;
+    text-decoration: none;
+    margin-left: 28px;
+    font-size: 1rem;
+    position: relative;
+}
+
+.navbar nav a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background: #fff;
+    left: 0;
+    bottom: -6px;
+    transition: 0.3s;
+}
+
+.navbar nav a:hover::after {
+    width: 100%;
+}
+
+/* Home Section */
+.home {
+  width: 100%;
+    height: 100%;
+  color: #fff;
+    min-height: 70vh;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding: 120px 0px 0px;
+    gap: 90px;
+
+    /* Background image */
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.75),
+        rgba(0, 0, 0, 0.75)
+    ), url('back.jpg');
+
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.skills {
+    width: 100%;
+    text-align: center;
+    margin-top: 80px;
+}
+
+/* Image Container */
+.image-container {
+    position: relative;
+}
+
+/* Inverted Parallelogram */
+.parallelogram {
+    width: 300px;
+    height: 290px;
+    transform: skew(15deg); /* inverse direction */
+    overflow: hidden;
+    border: 2px solid #555;
+}
+
+.parallelogram img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: skew(-15deg) scale(1.08);
+}
+
+/* Light Grey Shadow (below + left) */
+.shadow {
+    position: absolute;
+    width: 260px;
+    height: 26px;
+    background: rgba(200, 200, 200, 0.25);
+    filter: blur(14px);
+    left: -20px;
+    bottom: -30px;
+    border-radius: 50%;
+}
+
+/* Content */
+.content {
+    flex: 1;
+}
+.heading-bg {
+
+  background-color: #525050;
+  
+  background-size: 100% 100%;
+   clip-path: polygon(0 0, 95% 0, 100% 100%, 0 100%);
+  width: 350px; /* Dark background color */
+  color: #fff;           /* White text color for contrast */
+  padding: 5px 5px;  
+  padding-left: 20px;  /* Adds space above, below, left, and right */
+  display: inline-block; /* Makes the background wrap the text content width */
+  border-radius: 0px;    /* Optional: adds rounded corners */
+}
+.home-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.home-bottom {
+    width: 100%;
+    text-align: left;
+    padding-left: 0px;}
+
+.content h1 {
+    font-size: 2.9rem;
+    margin-bottom: 8px;
+    letter-spacing: 1px;
+}
+
+.content h3 {
+    font-size: 1.25rem;
+    font-weight: 400;
+    color: #aaa;
+    margin-bottom: 22px;
+}
+
+.content p {
+    font-size: 1.05rem;
+    line-height: 1.75;
+    color: #d2d2d2;
+    max-width: 880px;
+}
